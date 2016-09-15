@@ -30,4 +30,6 @@ Following Larman's suggestions to model with description classes maybe the event
 ### Do you think the model has passed the grade 2 (passing grade) criteria?
 Yes. With some changes as suggested the model has definitely passed the criteria for passing grade. However the model already describes the domain well enough in our opinion. The changes are only suggested to make it stronger.
 
+#### *References*
+
 1. Larman, Craig. 2005. *Applying UML and Patterns (Third Edition)*
