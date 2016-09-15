@@ -11,19 +11,23 @@ The descriptions of the associations are good, the arrows make the direction of 
 From a developer's point of view it would also be useful to know multiplicity beforehand. It might not be clear that a *Member* can have several boats for instance. Follow the guidelines set up by Larman [1, Chapter 9.14 *Applying UML: Multiplicity*].
 
 ### Do you think a domain expert (for example the Secretary) would understand the model why/why not?
-I think a seperation of the *Person* class into *Member* and *Secretary* classes would increase the understanding of the domain expert as it would be clearer that it is indeed two different kinds of users. In seperating the *Person* class you can also remove the *Authentication* class as it will already be clear that only users with the right kind of privileges can do a certain task and therefore take another step away from software and into the "real world" as described by Larman[1, Chapter 9.10 *Guideline: Think Like a Mapmaker; Use Domain Terms*].
+I think a seperation of the *Person* class into *Member*, *Treasurer* and *Secretary* classes would increase the understanding of the domain expert as it would be clearer that it is indeed different kinds of users. In seperating the *Person* class you can also remove the *Authentication* class as it will already be clear that only users with the right kind of privileges can do a certain task and therefore take another step away from software and into the "real world" as described by Larman[1, Chapter 9.10 *Guideline: Think Like a Mapmaker; Use Domain Terms*].
 
 Otherwise the descriptions are good and the associations are clear. The classes model the real world concepts needed.
 
 ### What are the strong points of the model, what do you think is really good and why?
 The strong points of the model are among other things the arrows pointing out the flow of the associations between classes. The descriptions are good and the classes model the concepts from the real world without using too many associations and classes to do so.
 
+Seperating the *Membership* into its own class follows the guidelines set out by Larman[1, Chapter 9.13 *Guideline: When to Model with 'Description' Classes?*].
+
 ### What are the weaknesses of the model, what do you think should be changed and why?
 The associations between *Boat*, *Booking* and *Calendar* are a little bit unclear if they are necessary. The model could benefit from multiplicity notations.
 
 As suggested above we would break the *Person* class into seperate classes. The enums for *Role* and *Type* feel a lot more like they belong in the design stage as they are purely software classes, not needed for the understanding of the domain.
 
+Following Larman's suggestions to model with description classes maybe the events should get a class of their own, seperate from *Calendar* as it is the events themselves that are of note to users and they are merely stored in the calendar.
+
 ### Do you think the model has passed the grade 2 (passing grade) criteria?
-Yes. With some changes as suggested the model has definitely passed the criteria for passing grade. However the model already describes the domain well enough. The changes are only suggested to make it stronger.
+Yes. With some changes as suggested the model has definitely passed the criteria for passing grade. However the model already describes the domain well enough in our opinion. The changes are only suggested to make it stronger.
 
 1. Larman, Craig. 2005. *Applying UML and Patterns (Third Edition)*
