@@ -11,7 +11,7 @@ The descriptions of the associations are good, the arrows make the direction of 
 From a developer's point of view it would also be useful to know multiplicity beforehand. It might not be clear that a *Member* can have several boats for instance. Follow the guidelines set up by Larman [1, Chapter 9.14 *Applying UML: Multiplicity*].
 
 ### Do you think a domain expert (for example the Secretary) would understand the model why/why not?
-I think a seperation of the *Person* class into *Member*, *Treasurer* and *Secretary* classes would increase the understanding of the domain expert as it would be clearer that it is indeed different kinds of users. In seperating the *Person* class you can also remove the *Authentication* class as it will already be clear that only users with the right kind of privileges can do a certain task and therefore take another step away from software and into the "real world" as described by Larman[1, Chapter 9.10 *Guideline: Think Like a Mapmaker; Use Domain Terms*].
+We think a seperation of the *Person* class into *Member*, *Treasurer* and *Secretary* classes would increase the understanding of the domain expert as it would be clearer that it is indeed different kinds of users. In seperating the *Person* class you can also remove the *Authentication* class as it will already be clear that only users with the right kind of privileges can do a certain task and therefore take another step away from software and into the "real world" as described by Larman[1, Chapter 9.10 *Guideline: Think Like a Mapmaker; Use Domain Terms*].
 
 Otherwise the descriptions are good and the associations are clear. The classes model the real world concepts needed.
 
