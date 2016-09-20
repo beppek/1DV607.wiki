@@ -26,7 +26,7 @@ We added "date" as an attribute to ClaendarEvent and also size, image and type t
 We did agree to that "Contains" and "Needs" probably aren't the best association names, but we could not think of any better names for those associations. At the end, we decided to change them to "Contain" and "Moors at".
 
 
-### Peer Review 2 By - Unknown
+### Peer Review 2 By - Isak Lundin
 
 In short, his peer review of our WS1 Model said:
 
