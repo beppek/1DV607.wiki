@@ -1,6 +1,6 @@
 Welcome to the 1DV607 wiki!
 
-You can find out first Domain Model [here](https://github.com/beppek/1DV607/blob/master/DomainModel.png)
+You can find our first Domain Model [here](https://github.com/beppek/1DV607/blob/master/DomainModel.png)
 
 You can find our second Domain Model, the one updated after the peer review, [here](https://github.com/beppek/1DV607/blob/master/UpdatedDomainModel.png)
 
