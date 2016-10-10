@@ -2,6 +2,9 @@
 
 ## Workshop 1
 
+- [First Domain Model](https://github.com/beppek/1DV607/blob/master/DomainModel.png)
+- [second Domain Model](https://github.com/beppek/1DV607/blob/master/UpdatedDomainModel.png)
+
 You can find our reviews below
 
 - [Tomas Vaedlund, Mikael Melander and Christoffer Ekblom](https://github.com/beppek/1DV607/wiki/PeerReview1)
