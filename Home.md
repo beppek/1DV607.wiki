@@ -19,8 +19,8 @@ You can find the reviews of our diagram below
 
 You can find my reviews below
 
-- [Sarpreet Singh Buttar & Songho Lee]() Language: Java
-- [Tobias Johansson]() Language: C#
+- [Sarpreet Singh Buttar & Songho Lee](https://github.com/beppek/1DV607/wiki/prssbsl) Language: Java
+- [Tobias Johansson](https://github.com/beppek/1DV607/wiki/prtj) Language: C#
 
 You can find the reviews of my diagrams and code below
 
