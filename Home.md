@@ -3,7 +3,7 @@
 ## Workshop 1
 
 - [First Domain Model](https://github.com/beppek/1DV607/blob/master/DomainModel.png)
-- [second Domain Model](https://github.com/beppek/1DV607/blob/master/UpdatedDomainModel.png)
+- [Second Domain Model](https://github.com/beppek/1DV607/blob/master/UpdatedDomainModel.png)
 
 You can find our reviews below
 
@@ -24,5 +24,5 @@ You can find my reviews below
 
 You can find the reviews of my diagrams and code below
 
-- [Axel Nilsson]()
-- [Linda Ott Olander]()
+- [By Axel Nilsson]()
+- [By Linda Ott Olander]()
