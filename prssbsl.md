@@ -5,6 +5,8 @@ Before I go any further I should say that I have 0 experience of working with Ja
 
 Sadly I was not able to get this application to work. I downloaded the runnable .jar version according to the instructions and it starts indeed. However I am unable to add any new members to the boat club. I click the button and input the information then hit save. The dialog box closes but I get no feedback on the input (no problem since user friendly wasn't part of the reqs) but the problem is that my newly added user doesn't show up in the list. I tried adding another user but can't seem to make that work either. From the instructions I am unable to figure out the correct path to go and as I do not have a Java IDE installed and do not wish to install one just to run a single app I am unable to test the application further.
 
+*Edit:* After handing in the review I was contaced by Sarpreet who wanted to know what was wrong with the runnable .jar file. After going through everything with him I got it up and running without any issues. I tested the application and it had no bugs that made it crash. Simple error handling was done well as far as I can tell.
+
 ### Implementation and Diagram Conformity
 Since I am not a Java programmer I will not go into details about the code and what each method does. It is also not necessary for me to review the conformity between diagrams and implementation. The class diagram and the implementation does indeed seem to conform. The classes retain the same names as in the diagram and the seperation of Model/View is the same as in the class diagram.
 
