@@ -24,5 +24,5 @@ You can find my reviews below
 
 You can find the reviews of my diagrams and code below
 
-- [By Axel Nilsson]()
-- [By Linda Ott Olander]()
+- [By Axel Nilsson](https://github.com/axnion/1DV607/blob/master/workshop_2/my_reviews_of_others/workshop_2_peer_review_BK.md)
+- [By Linda Ott Olander](https://github.com/beppek/1DV607/wiki/docs/Peer_Review_Beppe_Karlsson.pdf)
