@@ -17,6 +17,10 @@ You can find the reviews of our diagram below
 
 ## Workshop 2
 
+- [Design Diagrams](https://github.com/beppek/1DV607/wiki/Design-Diagrams) (first + final)
+- [Source Code(first)](https://github.com/beppek/1DV607-Design)
+- [Source Code(final)](https://github.com/beppek/1DV607-Design-Final)
+
 You can find my reviews below
 
 - [Sarpreet Singh Buttar & Songho Lee](https://github.com/beppek/1DV607/wiki/prssbsl) Language: Java
