@@ -21,7 +21,7 @@ You can find the reviews of our diagram below
 - [Source Code(first)](https://github.com/beppek/1DV607-Design)
 - [Source Code(final)](https://github.com/beppek/1DV607-Design-Final)
 - [Change Log](https://github.com/beppek/1DV607/wiki/Changes)
-- [changes.txt](https://github.com/beppek/1DV607-Design-Final/changes.txt)
+- [changes.txt](https://github.com/beppek/1DV607-Design-Final/blob/master/changes.txt)
 
 You can find my reviews below
 
