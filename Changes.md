@@ -22,3 +22,6 @@ To be honest this one was just as much due to Axel's feedback as it was due to m
 
 ### Updated Install Description
 Axel pointed out that he had some issues with running the program in Visual Studio for the first time. His problem was regarding getting the Newtonsoft JSON package. He recommended that the package should be included. The fault here did not lie in that the package was not included, which it already was, but in my description which poorly explained that if you had any issues to use NuGet to get that package. I updated the description to better reflect that the package is included but to update it in case of any issues. This is in case there are any issues with the external package to handle JSON.
+
+### A note on public BoatsOwned
+Axel pointed out the problem with having the list of BoatsOwned as public and recommended I return a read only list instead. I tried this implementation but no matter what I did I ran into issues with Newtonsoft JSON as the deserializer couldn't deserialize into a read only collection. Therefore I decided to keep the list as is. I did set access modifier of the set property to private but I know that is of little help as the content of the list can still be modified outside of the class. This is a problem that I was unable to solve due to Newtonsoft's issues with JSON deserialization.
