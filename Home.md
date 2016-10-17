@@ -20,6 +20,8 @@ You can find the reviews of our diagram below
 - [Design Diagrams](https://github.com/beppek/1DV607/wiki/Design-Diagrams) (first + final)
 - [Source Code(first)](https://github.com/beppek/1DV607-Design)
 - [Source Code(final)](https://github.com/beppek/1DV607-Design-Final)
+- [Change Log](https://github.com/beppek/1DV607/wiki/Changes)
+- [changes.txt](https://github.com/beppek/1DV607-Design-Final/changes.txt)
 
 You can find my reviews below
 
