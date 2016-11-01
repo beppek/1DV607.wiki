@@ -32,3 +32,18 @@ You can find the reviews of my diagrams and code below
 
 - [By Axel Nilsson](https://github.com/axnion/1DV607/blob/master/workshop_2/my_reviews_of_others/workshop_2_peer_review_BK.md)
 - [By Linda Ott Olander](https://github.com/beppek/1DV607/wiki/docs/Peer_Review_Beppe_Karlsson.pdf)
+
+## Workshop 3
+
+- [First Submission](https://github.com/beppek/blackjack)
+- [Final Submission](#)
+
+You can find my reviews below
+
+- [Anton Månsson and Mikael Andersson](https://github.com/beppek/1DV607/wiki/pramma) Language: Java
+- [Fredrik Olsson and Andras Balla](https://github.com/beppek/1DV607/wiki/prfoab) Language: Java
+
+You can find the reviews of my stuff below
+
+- [By Janty Azmat](#)
+- [By Jovydas Urbanavicius, Mantas Remeika and Jean-Pierre Salum](#)
