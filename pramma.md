@@ -33,7 +33,7 @@ An attempt has been made at removing the duplicated code and it is indeed remove
 ### Observer Pattern
 Immediately while looking at the Class Diagram I see that the Observer pattern is missing. Either this is an oversight in the redrawing of the diagram or the implementation is incorrect. However, after studying the implementation of the Observer Pattern I see nothing wrong so I just assume it has been overlooked in drawing the diagram.
 
-Though to make the observer subscription simpler I would argue that the dealer is the subject that needs to be observed as the dealer hands cards to all players including himself. A refactoring of the observer code would limit the need to add a subscriber to each new participant in the game.
+Though to make the observer subscription simpler I would argue that the dealer is the subject that needs to be observed as the dealer hands cards to all players including himself (ie Information Expert) [1, Chapter 17.11 *Information Expert (or Expert)*]. A refactoring of the observer code would limit the need to add a subscriber to each new participant in the game.
 
 ### Class Diagram Update to Reflect Changes
 As previously stated the Class Diagram is not up to date with the code and does not reflect all the changes.
