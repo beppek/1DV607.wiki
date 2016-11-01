@@ -9,7 +9,7 @@ I have not compiled the code as I don't have a Java IDE. My bandwidth is limited
 There are no instructions that I could see so the repo doesn't contain any information about where to find a runable. My limited experience with Java means I don't know where to look for one, or even what it's supposed to look like.
 
 ### Diagram - Implementation Conformity
-At first glance I notice that Soft 17 Implementation is missing from the class diagram. I also can't see any Observer pattern.
+At first glance I notice that Soft 17 Implementation is missing from the class diagram. I also can't see any Observer pattern. These are two patterns I expected to find in the diagram. However after studying the code I see that this diagram reflects the implementation. Therefore the conformity is there, the problem lies in the implementation which I will go through below.
 
 ### Hidden Dependency Between Controller and View
 The hidden dependency between controller and view is still there. In this case the hidden dependency is relating to the type of view we are working with. The GetInput method returns a character, which is clearly a console based solution. This means that the controller would need to be rewritten if the view changed to a GUI. A solution to this would be to create an enum with all the input selections, cast to that in the view and return it.
