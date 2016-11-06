@@ -35,8 +35,9 @@ You can find the reviews of my diagrams and code below
 
 ## Workshop 3
 
-- [First Submission](https://github.com/beppek/blackjack)
-- [Final Submission](#)
+- [Source Code and Diagrams](https://github.com/beppek/blackjack)
+- [Changes](https://github.com/beppek/1DV607/wiki/changesws3)
+- [changes.txt](https://github.com/beppek/1DV607/wiki/docs/changesws3.txt)
 
 You can find my reviews below
 
@@ -45,5 +46,5 @@ You can find my reviews below
 
 You can find the reviews of my stuff below
 
-- [By Janty Azmat](#)
-- [By Jovydas Urbanavicius, Mantas Remeika and Jean-Pierre Salum](#)
+- [By Janty Azmat](https://github.com/beppek/1DV607/wiki/docs/janty-azmat.pdf)
+- By Jovydas Urbanavicius, Mantas Remeika and Jean-Pierre Salum. **Not Received**
