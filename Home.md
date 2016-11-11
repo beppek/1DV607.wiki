@@ -4,6 +4,7 @@ Below you will find the links to all the material from the workshops in the cour
 
 - [First Domain Model](https://github.com/beppek/1DV607/blob/master/DomainModel.png)
 - [Second Domain Model](https://github.com/beppek/1DV607/blob/master/UpdatedDomainModel.png)
+- [Final Domain Model](https://github.com/beppek/1DV607/blob/master/DomainModelFinal.png)
 
 You can find our reviews below
 
